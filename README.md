@@ -9,7 +9,7 @@
 
 # Linhcheu Meng
 
-I’m a UX/UI designer and frontend developer in Phnom Penh. I work in Khmer and English. Some days I’m in Figma figuring out how a student saves a scholarship. Other days I’m in a terminal wiring up a stock alert.
+I don't know
 
 [![Portfolio](./assets/nav-portfolio.svg)](https://linhcheu.me)
 [![Design gallery](./assets/nav-gallery.svg)](https://linhcheu.me/gallery)
