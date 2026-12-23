@@ -1,38 +1,47 @@
 <a href="https://linhcheu.me">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/banner-mobile.svg">
-    <img src="./assets/banner.svg" width="100%" alt="Linhcheu Meng. Design in Figma. Build on Linux.">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="./assets/profile-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg">
+    <img src="./assets/profile.svg" width="100%" alt="Linhcheu — Design in Figma. Build on Linux.">
   </picture>
 </a>
 
-<img src="./assets/about.svg" width="100%" alt="I'm a full-stack developer at Sala Tech, a UX/UI designer and a senior Management Information Systems student at Paragon International University. From Figma wireframes to shipped web and mobile.">
+# Linhcheu Meng
 
-[![Design gallery](./assets/btn-gallery.svg)](https://linhcheu.me/gallery)
-[![Behance](./assets/btn-behance.svg)](https://www.behance.net/linhcheumeng)
-[![LinkedIn](./assets/btn-linkedin.svg)](https://linkedin.com/in/cheu0426)
+I don't know
 
-<img src="./assets/now.svg" width="100%" alt="At work: school management systems and Sala v3 with Nuxt and NestJS. Building: ezmenui. Freelance: graphic design at Luyriel Studio. Languages: Khmer, English, Chinese.">
+[![Portfolio](./assets/nav-portfolio.svg)](https://linhcheu.me)
+[![Design gallery](./assets/nav-gallery.svg)](https://linhcheu.me/gallery)
+[![Behance](./assets/nav-behance.svg)](https://www.behance.net/linhcheumeng)
+[![LinkedIn](./assets/nav-linkedin.svg)](https://linkedin.com/in/cheu0426)
 
-<a href="https://linhcheu.me">
-  <img src="./assets/btn-projects.svg" width="100%" alt="See my projects on linhcheu.me">
-</a>
+## Selected builds
 
-<img src="./assets/head-stack.svg" width="100%" alt="Tech stack">
+[![BEV Flow — inventory dashboard with a TypeScript excerpt from useDashboard.ts](./assets/bev-flow.webp)](https://github.com/linhcheu/bev-flow)
 
-<p align="center"><img src="./assets/stack.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python, Dart, SQL. Web and mobile: Next.js, React, Nuxt, Vue, Flutter, Expo, Tailwind CSS, shadcn/ui, Motion. Backend and data: NestJS, Node.js, Express, Laravel, PostgreSQL, Drizzle ORM, Supabase, Zod, Docker. Design: Figma, design systems, prototyping, Photoshop, Canva, CapCut. AI: Claude Code, OpenAI Codex, Antigravity, GitHub Copilot, MCP, agent skills, multi-agent. Tools: Linux, Git, GitHub, Bitbucket, pnpm, Vitest, Vercel."></p>
+A low-stock alert is only useful if you know who to call. I built **BEV Flow**, a dashboard that puts stock levels, supplier records, and sales reports in one place. Built with **Nuxt, Vue, and TypeScript**. [Browse the repository →](https://github.com/linhcheu/bev-flow)
 
-<img src="./assets/head-journey.svg" width="100%" alt="The journey">
+[![Orkas prototype with the same opportunity feed in Khmer and English, alongside the application tracker](./assets/orkas.webp)](https://linhcheu.me/uxui/orkas)
 
-<img src="./assets/journey.svg" width="100%" alt="Full-Stack Developer at Sala Tech, Dec 2026 to now. Founder of ezmenui and freelance graphic designer at Luyriel Studio, 2026 to now. UX/UI designer intern at Sala Tech, Jan to Aug 2026. Project Manager, MIS Challenge 2026. Frontend developer intern at Paragon.U, Oct 2025 to Nov 2026. Student Ambassador, 2025 to now. President, Table Tennis Club, 2024 to 2025.">
+A student finds a scholarship on Telegram. What happens between saving the link and submitting the application? **Orkas** is my 26-screen Figma prototype for that process. Students can save opportunities, check what each application needs, and track deadlines in Khmer or English. [Read the case study →](https://linhcheu.me/uxui/orkas)
 
-<img src="./assets/head-awards.svg" width="100%" alt="Awards">
+[![Amnan Preahthor — the Khmer audio library and downloads screens](./assets/amnan.webp)](https://apps.apple.com/kh/app/amnan-preahthor/id6767218899)
 
-<img src="./assets/awards.svg" width="100%" alt="Top 3 at Unipreneur Camp 2025. Best Presentation Skills Team, ASEAN-China-India Youth Leadership Summit 2024. 100% merit scholarship 2022. Grade A national exam 2022.">
+I designed the mobile listening experience for **Amnan Preahthor**, a meditation app. One detail I worked on was how listeners loop a passage when they want to hear it again. [iOS ↗](https://apps.apple.com/kh/app/amnan-preahthor/id6767218899) · [Android ↗](https://play.google.com/store/apps/details?id=com.preahthor.app)
 
-<img src="./assets/head-setup.svg" width="100%" alt="How I work">
+<details>
+<summary><strong>Inside my dev setup</strong></summary>
 
-<img src="./assets/setup.svg" width="100%" alt="OS: Linux. Design: Figma. Frontend: TypeScript, Next.js, Nuxt, Tailwind CSS. Terminal: Claude Code, OpenAI Codex.">
+```ts
+const workbench = {
+  os: "Linux",
+  design: "Figma",
+  frontend: ["TypeScript", "Next.js", "Nuxt", "Tailwind CSS"],
+  terminal: ["Claude Code", "OpenAI Codex"],
+};
+```
 
-<a href="https://linhcheu.me">
-  <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by. linhcheu.me">
-</a>
+I turn recurring tasks into reusable agent skills. The design work has its own archive, from Khmer event posters to the MIS Challenge campaign. [Open the gallery →](https://linhcheu.me/gallery)
+
+</details>
