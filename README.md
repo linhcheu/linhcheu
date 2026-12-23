@@ -5,16 +5,13 @@
   </picture>
 </a>
 
-I’m a **full-stack developer at Sala Tech**, a UX/UI designer and a senior **Management Information Systems** student at Paragon International University. I take ideas from Figma wireframes all the way to shipped web and mobile products.
+<img src="./assets/about.svg" width="100%" alt="I'm a full-stack developer at Sala Tech, a UX/UI designer and a senior Management Information Systems student at Paragon International University. From Figma wireframes to shipped web and mobile.">
 
 [![Design gallery](./assets/btn-gallery.svg)](https://linhcheu.me/gallery)
 [![Behance](./assets/btn-behance.svg)](https://www.behance.net/linhcheumeng)
 [![LinkedIn](./assets/btn-linkedin.svg)](https://linkedin.com/in/cheu0426)
 
-- 🛠️ **At work:** school management systems and the Sala v3 platform, with Nuxt and NestJS
-- 🚀 **Building:** **ezmenui**, my own product (coming soon)
-- 🎨 **Freelance:** graphic design at Luyriel Studio
-- 🗣️ **I speak:** Khmer (native), English (fluent), Chinese (basic)
+<img src="./assets/now.svg" width="100%" alt="At work: school management systems and Sala v3 with Nuxt and NestJS. Building: ezmenui. Freelance: graphic design at Luyriel Studio. Languages: Khmer, English, Chinese.">
 
 <a href="https://linhcheu.me">
   <img src="./assets/btn-projects.svg" width="100%" alt="See my projects on linhcheu.me">
@@ -26,22 +23,16 @@ I’m a **full-stack developer at Sala Tech**, a UX/UI designer and a senior **M
 
 <img src="./assets/head-journey.svg" width="100%" alt="The journey">
 
-| When | Role |
-|---|---|
-| Dec 2026 to now | **Full-Stack Developer**, Sala Tech |
-| 2026 to now | **Founder**, ezmenui · **Freelance Graphic Designer**, Luyriel Studio |
-| Jan to Aug 2026 | **UX/UI Designer intern**, Sala Tech |
-| Jun to Aug 2026 | **Project Manager**, MIS Challenge 2026 |
-| Oct 2025 to Nov 2026 | **Frontend Developer intern** (remote), Paragon.U |
-| 2025 to now | **Student Ambassador**, media team |
-| 2024 to 2025 | **President**, Paragon.U Table Tennis Club |
+<img src="./assets/journey.svg" width="100%" alt="Full-Stack Developer at Sala Tech, Dec 2026 to now. Founder of ezmenui and freelance graphic designer at Luyriel Studio, 2026 to now. UX/UI designer intern at Sala Tech, Jan to Aug 2026. Project Manager, MIS Challenge 2026. Frontend developer intern at Paragon.U, Oct 2025 to Nov 2026. Student Ambassador, 2025 to now. President, Table Tennis Club, 2024 to 2025.">
 
-**Awards:** Top 3 at Unipreneur Camp (2025) · Best Presentation Skills Team, ASEAN-China-India Youth Leadership Summit (2024) · 100% merit scholarship, Paragon.U (2022) · Grade A, national high school exam (2022)
+<img src="./assets/head-awards.svg" width="100%" alt="Awards">
+
+<img src="./assets/awards.svg" width="100%" alt="Top 3 at Unipreneur Camp 2025. Best Presentation Skills Team, ASEAN-China-India Youth Leadership Summit 2024. 100% merit scholarship 2022. Grade A national exam 2022.">
 
 <img src="./assets/head-setup.svg" width="100%" alt="How I work">
 
 <img src="./assets/setup.svg" width="100%" alt="OS: Linux. Design: Figma. Frontend: TypeScript, Next.js, Nuxt, Tailwind CSS. Terminal: Claude Code, OpenAI Codex.">
 
-I turn recurring tasks into reusable agent skills. The design work has its own archive, from Khmer event posters to the MIS Challenge campaign. [Open the gallery →](https://linhcheu.me/gallery)
-
-Thanks for stopping by. 🌙 [linhcheu.me](https://linhcheu.me)
+<a href="https://linhcheu.me">
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by. linhcheu.me">
+</a>
