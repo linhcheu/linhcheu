@@ -5,6 +5,10 @@
   </picture>
 </a>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=linhcheu&label=PROFILE+VIEWS&color=cf3b29&style=for-the-badge" alt="Profile views">
+</p>
+
 <img src="./assets/about.svg" width="100%" alt="I'm a full-stack developer at Sala Tech, a UX/UI designer and a senior Management Information Systems student at Paragon International University. From Figma wireframes to shipped web and mobile.">
 
 [![Design gallery](./assets/btn-gallery.svg)](https://linhcheu.me/gallery)
